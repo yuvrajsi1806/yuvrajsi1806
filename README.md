@@ -1,6 +1,6 @@
 # Hi, I'm Yuvraj Singh Rajpurohit 👋
 
-### Software Development | Data Analytics | Computer Science & Engineering
+### Software Development | Data Analytics | AI Engineer | Computer Science & Engineering
 
 I'm a final-year Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
